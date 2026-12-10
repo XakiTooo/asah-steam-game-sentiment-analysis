@@ -1,0 +1,18 @@
+{
+  "registered_at_utc": "2026-11-01T01:22:45.780118+00:00",
+  "scheme": "SVM_word_char_tfidf",
+  "reason": "Word-only SVM validation underperforms word+character Logistic Regression; test the feature extraction effect using the same SVM algorithm.",
+  "C_grid": [
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "class_weight_grid": [
+    "balanced",
+    null
+  ],
+  "selection": "validation macro F1, then validation accuracy",
+  "test_metrics_file_existed_at_registration": false,
+  "test_data_used_for_parameter_selection": false
+}

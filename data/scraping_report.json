@@ -1,0 +1,21 @@
+{
+  "appid": 2483190,
+  "pages": 151,
+  "started_at_utc": "2026-11-01T00:27:24.619300+00:00",
+  "query_summary": {
+    "num_reviews": 100,
+    "review_score": 8,
+    "review_score_desc": "Very Positive",
+    "total_positive": 38011,
+    "total_negative": 8211,
+    "total_reviews": 46222
+  },
+  "updated_at_utc": "2026-11-01T00:31:22.101757+00:00",
+  "collected_reviews": 15000,
+  "endpoint": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "language_filter": "english",
+  "sort_order": "recent",
+  "purchase_filter": "all",
+  "source": "Direct Python requests; not a pre-existing dataset",
+  "raw_csv_sha256": "12459c4db718b0849a4dcfdca765be824b43218471216f1ddf4d9f66156cd0c4"
+}

@@ -1,0 +1,6 @@
+{
+  "mode": "incremental execution in two local kernels",
+  "note": "Original executed outputs/counts preserved. Training cells followed by independently executed feature-ablation/evaluation cells; no fabricated outputs.",
+  "base_notebook_sha256": "3f2a929dbdf435899694038315d29ae7c9ca3e30352c48480224b2d0ab98a843",
+  "continuation_sha256": "2d4278e087db58f84d6d9e1010c8d400017f6970d93805555244dff6f8b1ae95"
+}

@@ -1,0 +1,12 @@
+{
+  "SVM_word_tfidf": {
+    "C": 0.5,
+    "class_weight": "balanced",
+    "selected_on": "validation_macro_f1_then_accuracy"
+  },
+  "LogReg_word_char_tfidf": {
+    "C": 4.0,
+    "class_weight": "balanced",
+    "selected_on": "validation_macro_f1_then_accuracy"
+  }
+}

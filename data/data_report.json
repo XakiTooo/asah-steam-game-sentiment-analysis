@@ -1,0 +1,17 @@
+{
+  "raw_reviews": 15000,
+  "clean_unique_reviews": 11805,
+  "class_counts_native": {
+    "positif": 8181,
+    "negatif": 3624
+  },
+  "exclusions": {
+    "duplicate_id_or_normalized_text": 3017,
+    "empty_or_too_little_alphabetic_text": 178
+  },
+  "at_least_3000": true,
+  "at_least_10000": true,
+  "language_basis": "Steam API english filter and language field; not independent language audit",
+  "neutral_class": "Not supplied by Steam; would require separate text labeling",
+  "model_status": "Not trained; no accuracy claim"
+}

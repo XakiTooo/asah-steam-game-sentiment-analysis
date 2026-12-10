@@ -1,0 +1,14 @@
+{
+  "status": "EXPERIMENT_WITH_CONTEXT_WEAK_LABELS",
+  "samples": 11785,
+  "schemes": 5,
+  "selected_by_validation_macro_f1": "DistilBERT_finetuned",
+  "all_three_test_at_least_85": false,
+  "at_least_three_test_at_least_85": false,
+  "test_85_scheme_count": 1,
+  "at_least_one_test_at_least_85": true,
+  "one_train_and_test_above_92": false,
+  "majority_baseline_test_accuracy": 0.5248196860415782,
+  "human_validated": false,
+  "limitation": "Metrics measure agreement with a pretrained labeler, not independently human-validated sentiment accuracy."
+}

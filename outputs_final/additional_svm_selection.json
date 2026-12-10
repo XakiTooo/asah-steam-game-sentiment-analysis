@@ -1,0 +1,6 @@
+{
+  "C": 0.5,
+  "class_weight": "balanced",
+  "validation_accuracy": 0.8566581849024597,
+  "validation_macro_f1": 0.8303824312114632
+}

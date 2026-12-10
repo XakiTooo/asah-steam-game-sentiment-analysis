@@ -1,0 +1,52 @@
+{
+  "integrity_checks": {
+    "unique_ids": true,
+    "unique_normalized_texts": true,
+    "three_classes": true,
+    "nonempty_text": true,
+    "all_ids_from_self_scraping": true,
+    "base_source_retained": true,
+    "dataset_hash_matches_training": true,
+    "split_covers_each_id_once": true,
+    "no_normalized_text_crosses_subsets": true,
+    "all_models_predict_same_split_rows": true,
+    "prediction_truth_matches_saved_labels": true,
+    "metrics_match_predictions": true,
+    "all_code_cells_executed": true,
+    "notebook_has_no_error_outputs": true,
+    "categorical_inference_saved": true,
+    "status_matches_dataset_count": true,
+    "status_matches_scheme_count": true,
+    "selected_using_validation": true
+  },
+  "all_integrity_checks_pass": true,
+  "dataset_sha256": "a49f382587acd83731a0bba979e1f6b0c19915d88e92487bad7a40cc1c2ce795",
+  "samples": 11785,
+  "raw_samples": 15000,
+  "model_artifact_sha256": {
+    "SVM_word_tfidf": "ba9e2661b7c259851d0ec303d00021bfaf3218aacd6cb8aeb9be246142222064",
+    "LogReg_word_char_tfidf": "40dc0fd7dc2ab0d9a7473dd5e11113a0d3c53d9d29e34a8e44483e6ced6675d5",
+    "TextCNN_embedding": "9b83de1c24050355acb499c5ba7e7107de26c3b14285a6cd1f521534706cb2ed",
+    "DistilBERT_finetuned": "6cf9952107394c7872f5c050d838fd933190869eb74cc3a4193f9825884ab126",
+    "SVM_word_char_tfidf": "ad0c3bf01e601d5625a1a14e43a7456d82c98b7f53d3640df8badd52320450a2"
+  },
+  "metrics_sha256": "eb219de0097f7ad34357ec67a2f98101730d720542265e982333b0bf6d2229a0",
+  "predictions_sha256": "80af7f7bb4795db812bb111b65506f6da3377224b7aded2d757d323687a37f15",
+  "minimum_3000": true,
+  "minimum_10000": true,
+  "measured_status": {
+    "status": "EXPERIMENT_WITH_CONTEXT_WEAK_LABELS",
+    "samples": 11785,
+    "schemes": 5,
+    "selected_by_validation_macro_f1": "DistilBERT_finetuned",
+    "all_three_test_at_least_85": false,
+    "at_least_three_test_at_least_85": false,
+    "test_85_scheme_count": 1,
+    "at_least_one_test_at_least_85": true,
+    "one_train_and_test_above_92": false,
+    "majority_baseline_test_accuracy": 0.5248196860415782,
+    "human_validated": false,
+    "limitation": "Metrics measure agreement with a pretrained labeler, not independently human-validated sentiment accuracy."
+  },
+  "warning": "Integrity and teacher-label test scores do not certify human label correctness or a reviewer grade."
+}

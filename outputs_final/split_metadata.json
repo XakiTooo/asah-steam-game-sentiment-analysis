@@ -1,0 +1,10 @@
+{
+  "dataset_sha256": "a49f382587acd83731a0bba979e1f6b0c19915d88e92487bad7a40cc1c2ce795",
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "validation": 0.1,
+    "test": 0.2
+  },
+  "features": "clean_text only; no recommendation, confidence, teacher probabilities, IDs, or metadata"
+}
